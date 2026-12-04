@@ -1,3 +1,3 @@
-"""Planned for JR-01. Define costs and exact chances."""
+"""Define cost outcomes and driver tables. Planned work for JR-01 (#2)."""
 
 TICKET = "JR-01"

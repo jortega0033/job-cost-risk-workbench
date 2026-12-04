@@ -1,3 +1,3 @@
-"""Planned for JR-06. Connect offline estimate replay and export."""
+"""Build the offline estimate view and export. Planned work for JR-06 (#7)."""
 
 TICKET = "JR-06"

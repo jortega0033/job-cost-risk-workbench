@@ -1,3 +1,3 @@
-"""Planned for JR-02. Build exact sparse convolution."""
+"""Build sparse exact convolution. Planned work for JR-02 (#3)."""
 
 TICKET = "JR-02"
