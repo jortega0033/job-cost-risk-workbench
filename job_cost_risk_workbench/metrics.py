@@ -1,3 +1,3 @@
-"""Planned for JR-03. Compute and explain budget results."""
+"""Explain exact budgets and quantiles. Planned work for JR-05 (#6)."""
 
-TICKET = "JR-03"
+TICKET = "JR-05"

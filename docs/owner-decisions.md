@@ -6,6 +6,7 @@
 | JR-D02 | 2026-12-04 | Prepare the scaffold and backlog first. Start implementation through the phase 1 tickets. |
 | JR-D03 | 2026-12-04 | Use original fixture inputs and an independent comparison for the release score. |
 | JR-D04 | 2026-12-04 | Use a shared light and dark token stylesheet and native browser controls. |
+| JR-D05 | 2026-12-04 | Adopt the revised scope in phase 1. Plan exact shared-driver inference, the independent and dependent references and the 40-group benchmark. Align the tickets and offline estimate workflow. |
 
 ## Program decisions
 

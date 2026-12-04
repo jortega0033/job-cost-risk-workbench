@@ -1,3 +1,3 @@
-"""Planned for JR-05. Build estimate and budget comparison views."""
+"""Build the offline estimate view and export. Planned work for JR-06 (#7)."""
 
-TICKET = "JR-05"
+TICKET = "JR-06"
